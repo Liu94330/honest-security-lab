@@ -9,6 +9,7 @@ const path = require('node:path');
 const root = path.join(__dirname, '..');
 const allowed = new Set([
   '.gitignore', '.gitattributes', 'README.md', 'RELEASE-CHECKLIST.md', 'index.html',
+  'LICENSE',
   'examples/events.csv', 'src/emblem.svg', 'src/lab.css', 'src/desk.css',
   ...['analysis','data','desk','insights','lab','planner','probe','ui'].map(n=>'src/'+n+'.js'),
   ...['analysis','data','insights','offline','planner','probe','release'].map(n=>'tests/'+n+'.test.js'),
