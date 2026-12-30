@@ -1,0 +1,13 @@
+time,kind,client,user,path,code,outcome,truth
+2026-05-18T09:00:00Z,request,desk-03,,/home,200,,normal
+2026-05-18T09:00:15Z,login,desk-03,u-03,/login,200,ok,normal
+2026-05-18T09:00:30Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:00:45Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:01:00Z,request,desk-03,u-03,/orders,200,,normal
+2026-05-18T09:01:15Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:01:30Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:01:45Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:02:00Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:02:15Z,login,node-07,u-09,/login,401,fail,risk
+2026-05-18T09:02:30Z,request,desk-12,,/help,200,,normal
+2026-05-18T09:02:45Z,login,desk-12,,/login,401,fail,unknown

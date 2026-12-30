@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "mode": "enforce",
+  "listenPort": 0,
+  "upstreamPort": 0,
+  "methods": ["GET", "HEAD", "POST"],
+  "denyPaths": ["/private"],
+  "rate": {
+    "limit": 5,
+    "windowMs": 10000
+  },
+  "limits": {
+    "maxBodyBytes": 65536,
+    "maxResponseBytes": 262144,
+    "maxInFlight": 8,
+    "maxConnections": 32,
+    "requestMs": 3000,
+    "upstreamMs": 1500
+  }
+}

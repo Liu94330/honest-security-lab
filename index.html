@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; connect-src 'none'; object-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'none'">
+<title>老实人实验室 · 离线防御演练</title>
+<link rel="icon" href="src/emblem.svg">
+<link rel="stylesheet" href="src/lab.css">
+<link rel="stylesheet" href="src/desk.css">
+</head>
+<body>
+<p id="style-warning" role="alert">未加载主样式。请确认 index.html 旁的 src 文件夹中包含 lab.css，保留完整目录并重新打开页面。</p>
+<nav id="nav" aria-label="实验室导航"></nav>
+<button class="veil" data-act="menu" aria-label="关闭侧栏"></button>
+<div id="workspace">
+  <header id="top"></header>
+  <main id="view"><p>请在支持 JavaScript 的现代浏览器中直接打开，并保留同目录的 src 文件夹。</p></main>
+</div>
+<dialog aria-labelledby="modal-heading" id="overlay"></dialog>
+<div id="message" role="status" aria-live="polite"></div>
+<script src="src/data.js"></script>
+<script src="src/analysis.js"></script>
+<script src="src/insights.js"></script>
+<script src="src/probe.js"></script>
+<script src="src/planner.js"></script>
+<script src="src/desk.js"></script>
+<script src="src/ui.js"></script>
+<script src="src/lab.js"></script>
+</body>
+</html>
