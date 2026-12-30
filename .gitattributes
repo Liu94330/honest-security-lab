@@ -1,0 +1,24 @@
+# Never include local browser test artifacts in git archive.
+/.qa export-ignore
+/.qa/** export-ignore
+local*.json export-ignore
+*.log export-ignore
+*.jsonl export-ignore
+*.ndjson export-ignore
+*.har export-ignore
+*.pcap* export-ignore
+*.csv export-ignore
+/examples/events.csv -export-ignore
+*.env export-ignore
+.env* export-ignore
+*.pem export-ignore
+*.key export-ignore
+*.p12 export-ignore
+*.pfx export-ignore
+*.crt export-ignore
+*.cer export-ignore
+*.der export-ignore
+*.jks export-ignore
+.DS_Store export-ignore
+._* export-ignore
+__MACOSX export-ignore
